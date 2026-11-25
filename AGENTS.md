@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site content (games, characters, cameos, news, timeline) lives in static files under `src/data/`; why: no backend yet, easy to edit.
+- Site-wide settings such as the Instagram link live in `src/config/site.ts`; why: one place to fill in later.

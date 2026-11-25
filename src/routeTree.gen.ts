@@ -10,33 +10,102 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ASerieRouteImport } from './routes/a-serie'
+import { Route as ParticipacoesRouteImport } from './routes/participacoes'
+import { Route as PersonagensRouteImport } from './routes/personagens'
+import { Route as JogosIndexRouteImport } from './routes/jogos.index'
+import { Route as JogosSlugRouteImport } from './routes/jogos.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ASerieRoute = ASerieRouteImport.update({
+  id: '/a-serie',
+  path: '/a-serie',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ParticipacoesRoute = ParticipacoesRouteImport.update({
+  id: '/participacoes',
+  path: '/participacoes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PersonagensRoute = PersonagensRouteImport.update({
+  id: '/personagens',
+  path: '/personagens',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JogosIndexRoute = JogosIndexRouteImport.update({
+  id: '/jogos/',
+  path: '/jogos/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JogosSlugRoute = JogosSlugRouteImport.update({
+  id: '/jogos/$slug',
+  path: '/jogos/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/a-serie': typeof ASerieRoute
+  '/participacoes': typeof ParticipacoesRoute
+  '/personagens': typeof PersonagensRoute
+  '/jogos/$slug': typeof JogosSlugRoute
+  '/jogos/': typeof JogosIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/a-serie': typeof ASerieRoute
+  '/participacoes': typeof ParticipacoesRoute
+  '/personagens': typeof PersonagensRoute
+  '/jogos/$slug': typeof JogosSlugRoute
+  '/jogos': typeof JogosIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/a-serie': typeof ASerieRoute
+  '/participacoes': typeof ParticipacoesRoute
+  '/personagens': typeof PersonagensRoute
+  '/jogos/$slug': typeof JogosSlugRoute
+  '/jogos/': typeof JogosIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/a-serie'
+    | '/participacoes'
+    | '/personagens'
+    | '/jogos/$slug'
+    | '/jogos/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/a-serie'
+    | '/participacoes'
+    | '/personagens'
+    | '/jogos/$slug'
+    | '/jogos'
+  id:
+    | '__root__'
+    | '/'
+    | '/a-serie'
+    | '/participacoes'
+    | '/personagens'
+    | '/jogos/$slug'
+    | '/jogos/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ASerieRoute: typeof ASerieRoute
+  ParticipacoesRoute: typeof ParticipacoesRoute
+  PersonagensRoute: typeof PersonagensRoute
+  JogosSlugRoute: typeof JogosSlugRoute
+  JogosIndexRoute: typeof JogosIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +117,51 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/a-serie': {
+      id: '/a-serie'
+      path: '/a-serie'
+      fullPath: '/a-serie'
+      preLoaderRoute: typeof ASerieRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/participacoes': {
+      id: '/participacoes'
+      path: '/participacoes'
+      fullPath: '/participacoes'
+      preLoaderRoute: typeof ParticipacoesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/personagens': {
+      id: '/personagens'
+      path: '/personagens'
+      fullPath: '/personagens'
+      preLoaderRoute: typeof PersonagensRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/jogos/': {
+      id: '/jogos/'
+      path: '/jogos'
+      fullPath: '/jogos/'
+      preLoaderRoute: typeof JogosIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/jogos/$slug': {
+      id: '/jogos/$slug'
+      path: '/jogos/$slug'
+      fullPath: '/jogos/$slug'
+      preLoaderRoute: typeof JogosSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ASerieRoute: ASerieRoute,
+  ParticipacoesRoute: ParticipacoesRoute,
+  PersonagensRoute: PersonagensRoute,
+  JogosSlugRoute: JogosSlugRoute,
+  JogosIndexRoute: JogosIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
