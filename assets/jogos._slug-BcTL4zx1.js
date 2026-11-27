@@ -1,0 +1,1 @@
+import{o as e,t}from"./link-DSf7gBCs.js";var n=e(),r=()=>(0,n.jsxs)(`div`,{className:`py-32 text-center`,children:[(0,n.jsx)(`h1`,{className:`text-3xl font-bold`,children:`Jogo não encontrado`}),(0,n.jsx)(t,{to:`/jogos`,className:`mt-4 inline-block text-primary`,children:`Voltar aos jogos`})]});export{r as notFoundComponent};
