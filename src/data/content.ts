@@ -133,6 +133,7 @@ export interface NewsItem {
 
 // Notícias de exemplo — edite esta lista para publicar as novidades do site.
 export const news: NewsItem[] = [
+  { title: "Sons of Sparta é lançado de surpresa", date: "Fevereiro de 2026", tag: "Lançamento", excerpt: "Anunciado no State of Play, o jogo 2D com o jovem Kratos e Deimos chegou ao PS5 no mesmo dia. A versão de PS4 saiu em novembro." },
   { title: "God of War completa 20 anos", date: "Março de 2025", tag: "Aniversário", excerpt: "Em 22 de março de 2025 a franquia comemorou duas décadas desde o lançamento do primeiro jogo no PlayStation 2." },
   { title: "Série live-action em produção", date: "2025", tag: "TV", excerpt: "A adaptação de God of War está em desenvolvimento pela Amazon para o Prime Video." },
   { title: "Ragnarök chega ao PC", date: "Setembro de 2024", tag: "Lançamento", excerpt: "God of War Ragnarök foi lançado para PC em 19 de setembro de 2024, incluindo a expansão Valhalla." },
@@ -146,15 +147,16 @@ export interface TimelineEntry {
 }
 
 export const storyTimeline: TimelineEntry[] = [
-  { order: 1, game: "Ascension", event: "Kratos rompe o juramento com Ares e enfrenta as Fúrias." },
-  { order: 2, game: "Chains of Olympus", event: "Servindo os deuses, salva Hélio e abandona a filha Calliope." },
-  { order: 3, game: "God of War", event: "Derrota Ares com a Caixa de Pandora e se torna Deus da Guerra." },
-  { order: 4, game: "Ghost of Sparta", event: "Encontra a mãe e o irmão Deimos, e mata Tânatos." },
-  { order: 5, game: "Betrayal", event: "Acusado de matar Argos, aumenta o conflito com o Olimpo." },
-  { order: 6, game: "God of War II", event: "Traído por Zeus, busca as Irmãs do Destino e volta no tempo." },
-  { order: 7, game: "God of War III", event: "Destrói o Olimpo, mata Zeus e libera a Esperança." },
-  { order: 8, game: "A Call from the Wilds", event: "Atreus vive sua primeira caçada em Midgard." },
-  { order: 9, game: "God of War (2018)", event: "Pai e filho espalham as cinzas de Faye; Atreus é Loki." },
-  { order: 10, game: "Ragnarök", event: "O fim dos tempos chega a Asgard e Odin cai." },
-  { order: 11, game: "Valhalla", event: "Kratos enfrenta o passado e aceita ser o novo Deus da Guerra." },
+  { order: 1, game: "Sons of Sparta", event: "Ainda jovem, Kratos treina na Agogê e parte com Deimos em busca de um cadete desaparecido." },
+  { order: 2, game: "Ascension", event: "Kratos rompe o juramento com Ares e enfrenta as Fúrias." },
+  { order: 3, game: "Chains of Olympus", event: "Servindo os deuses, salva Hélio e abandona a filha Calliope." },
+  { order: 4, game: "God of War", event: "Derrota Ares com a Caixa de Pandora e se torna Deus da Guerra." },
+  { order: 5, game: "Ghost of Sparta", event: "Encontra a mãe e o irmão Deimos, e mata Tânatos." },
+  { order: 6, game: "Betrayal", event: "Acusado de matar Argos, aumenta o conflito com o Olimpo." },
+  { order: 7, game: "God of War II", event: "Traído por Zeus, busca as Irmãs do Destino e volta no tempo." },
+  { order: 8, game: "God of War III", event: "Destrói o Olimpo, mata Zeus e libera a Esperança." },
+  { order: 9, game: "A Call from the Wilds", event: "Atreus vive sua primeira caçada em Midgard." },
+  { order: 10, game: "God of War (2018)", event: "Pai e filho espalham as cinzas de Faye; Atreus é Loki." },
+  { order: 11, game: "Ragnarök", event: "O fim dos tempos chega a Asgard e Odin cai." },
+  { order: 12, game: "Valhalla", event: "Kratos enfrenta o passado e aceita ser o novo Deus da Guerra." },
 ];
