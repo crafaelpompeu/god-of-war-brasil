@@ -1,7 +1,6 @@
-// Configurações do site. Quando a conta do Instagram for criada,
-// basta preencher `instagramUrl` (ex.: "https://www.instagram.com/godofwarbrasil").
+// Configurações do site. Para trocar o Instagram, altere `instagramUrl` e `instagramHandle`.
 export const siteConfig = {
   name: "God of War Brasil",
-  instagramUrl: "",
-  instagramHandle: "@godofwarbrasil",
+  instagramUrl: "https://www.instagram.com/godofwar.brasil",
+  instagramHandle: "@godofwar.brasil",
 };
